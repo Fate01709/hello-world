@@ -1,2 +1,2 @@
 # hello-world
-"Este repositorio es para practicar el GitHub flujo"
+"Soy Luis Bustos, tengo 17 años, AYUDAAAAAAAAA"
